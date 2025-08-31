@@ -34,6 +34,7 @@ body {
   background: center url("./images/image-product-desktop.jpg");
   background-size: cover;
   border-radius: 10px 0 0 10px;
+  filter: contrast(120%) brightness(90%);
 }
 
 .description {
