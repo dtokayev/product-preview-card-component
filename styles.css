@@ -100,7 +100,8 @@ button {
   border-radius: 8px;
 }
 
-button:hover {
+button:hover,
+button:focus {
   background-color: var(--green-700);
 }
 
