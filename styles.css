@@ -25,7 +25,6 @@ body {
 
 .card {
   max-width: 600px;
-  height: 450px;
   display: grid;
   grid-template-columns: 1fr 1fr;
 }
@@ -48,6 +47,7 @@ h1 {
   margin: 0 0 .8em 0;
   font-family: "Fraunces", serif;
   font-weight: 700;
+  font-size: clamp(1.95em, 7vw, 2em);
   line-height: 1em;
 }
 
@@ -108,4 +108,30 @@ button > span {
   font-weight: 700;
   font-family: "Montserrat", sans-serif;
   font-size: 14px;
+}
+
+@media only screen and (max-width: 650px) {
+  .card {
+    width: 92%;
+    grid-template-columns: 1fr;
+  }
+
+  .image {
+    background: center url("./images/image-product-mobile.jpg");
+    background-size: cover;
+    height: clamp(280px, calc(280px + 15vw), 350px);
+    border-radius: 10px 10px 0 0;
+  }
+
+  .description {
+    border-radius: 0 0 10px 10px;
+  }
+  
+  p {
+    margin-bottom: 1em;
+  }
+
+  .price-container {
+    margin-bottom: 1.2em;
+  }
 }
