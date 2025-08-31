@@ -99,6 +99,10 @@ button {
   border-radius: 8px;
 }
 
+button:hover {
+  background-color: var(--green-700);
+}
+
 button > span {
   font-weight: 700;
   font-family: "Montserrat", sans-serif;
